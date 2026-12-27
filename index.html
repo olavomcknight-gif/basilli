@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Basilli | Cases for brass instruments and saxophones</title>
+<meta name="description" content="Choose your saxophone, trumpet, trombone, horn or tuba and see the cases that fit your model. Pick the material and color. International shipping.">
+<meta name="theme-color" content="#6b1030">
+<meta property="og:title" content="Basilli: cases for brass instruments and saxophones">
+<meta property="og:description" content="Choose your instrument and model, see the cases that fit, pick the material.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;600&family=Hanken+Grotesk:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#find" data-t="skip">Skip to case finder</a>
+<p id="demo" data-t="demo" hidden></p>
+<header class="wrap">
+  <a class="logo" href="#top"><img src="logo.svg" alt="Basilli" width="148" height="50"></a>
+  <nav><a href="#find" data-t="navFind">Find a case</a><a href="#materials" data-t="navMat">Materials</a><a href="#measure" data-t="navMeasure">How to measure</a></nav>
+  <select id="lang"></select>
+  <button id="cartBtn" class="btn small"><span data-t="cart">Cart</span> <b id="count">0</b></button>
+</header>
+<main id="top">
+  <section class="hero"><div class="wrap">
+    <div><h1 data-t="heroTitle">Tell us your horn. We'll show the cases that fit.</h1>
+      <p data-t="heroText">Cases for saxophones, trumpets, trombones, horns and tubas, matched by model and finished in the material you choose.</p>
+      <a class="btn brass" href="#find" data-t="navFind">Find a case</a></div>
+    <div id="heroArt"></div>
+  </div></section>
+
+  <section id="find" class="wrap">
+    <h2 data-t="chooseInst">Choose your instrument</h2>
+    <div id="types"></div>
+    <div class="modelhead"><h2 data-t="chooseModel">Choose your model</h2>
+      <div id="units" class="seg" role="group"><button data-u="in">in</button><button data-u="cm">cm</button></div></div>
+    <div id="models"></div>
+    <form id="custom" hidden novalidate>
+      <p data-t="customHelp"></p>
+      <label><span data-t="length"></span> (<i class="u"></i>)<input id="cLen" inputmode="decimal" autocomplete="off"></label>
+      <label><span data-t="bell"></span> (<i class="u"></i>)<input id="cBell" inputmode="decimal" autocomplete="off"></label>
+      <button class="btn" data-t="check"></button>
+      <p id="cErr" role="alert"></p>
+    </form>
+  </section>
+
+  <section id="results"><div class="wrap">
+    <h2 id="resTitle" aria-live="polite"></h2><p id="resNote"></p>
+    <div id="cases"></div>
+  </div></section>
+
+  <section id="materials" class="wrap">
+    <h2 data-t="matTitle">Shells protect more. Fabric weighs less.</h2>
+    <div id="mats"></div>
+  </section>
+
+  <section id="measure"><div class="wrap">
+    <div id="measArt"></div>
+    <div><h2 data-t="measTitle">Two measurements decide the fit</h2>
+      <p data-t="meas1"></p><p data-t="meas2"></p><p data-t="meas3"></p>
+      <button id="measBtn" class="btn" data-t="measBtn"></button></div>
+  </div></section>
+</main>
+<footer><div class="wrap">
+  <img src="logo-light.svg" alt="Basilli" width="178" height="60">
+  <nav><a href="#find" data-t="navFind">Find a case</a><a href="#materials" data-t="navMat">Materials</a><a href="#measure" data-t="navMeasure">How to measure</a><span id="contact"></span></nav>
+  <p data-t="marks"></p>
+</div></footer>
+
+<dialog id="config" aria-labelledby="cfgTitle"></dialog>
+<dialog id="cart" aria-labelledby="cartTitle"></dialog>
+<script src="config.js"></script><script src="data.js"></script><script src="i18n.js"></script><script src="art.js"></script><script src="app.js"></script>
+</body>
+</html>
