@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 100" role="img" aria-label="Basilli">
+  <g fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 20H70a17 17 0 0 1 0 34H46M70 54h5a16 16 0 0 1 0 32H46V20"/>
+    <circle cx="127" cy="65" r="21"/><path d="M148 44V86"/>
+    <path d="M195 51C189 42 168 42 168 54C168 67 197 62 197 75C197 89 174 89 167 79"/>
+    <path d="M218 46V86M238 16V86M258 16V86M278 46V86"/>
+  </g>
+  <path fill="#ffffff" d="M38 14.500C22 14 12 10 6 0Q2 20 6 40C12 30 22 26 38 25.500Z"/>
+  <g fill="#ffd45c"><rect x="210" y="22" width="16" height="11" rx="4"/><rect x="270" y="22" width="16" height="11" rx="4"/></g>
+</svg>
